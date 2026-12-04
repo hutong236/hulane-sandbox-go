@@ -1,0 +1,9 @@
+# 本地构建产物
+/hulane-sandbox-go
+/server
+*.test
+
+coverage/
+*.log
+.DS_Store
+.env*
